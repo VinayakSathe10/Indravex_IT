@@ -40,21 +40,21 @@ export function ContactPage() {
     {
       icon: Mail,
       title: "Email",
-      value: "info@indravex.com",
-      link: "mailto:info@indravex.com",
+      value: "indravextechnologies@gmail.com",
+      link: "mailto:indravextechnologies@gmail.com",
       accent: "text-blue-400"
     },
     {
       icon: Phone,
       title: "Phone",
-      value: "+91 (20) 4567-8900",
-      link: "tel:+912045678900",
+      value: "+91 7666506689",
+      link: "tel:917666506689",
       accent: "text-purple-400"
     },
     {
       icon: MapPin,
       title: "Headquarters",
-      value: "Viman Nagar, Pune, India",
+      value: "Pimple Gurav, Pune, India",
       link: "#",
       accent: "text-blue-400"
     }

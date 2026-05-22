@@ -1,5 +1,5 @@
-import { Link } from "react-router";
-import { ArrowRight, Sparkles, Zap, Shield, BarChart3 } from "lucide-react";
+// import { Link } from "react-router";
+import {  Sparkles, Zap, Shield, BarChart3 } from "lucide-react";
 import { motion, Variants } from "framer-motion";
 
 export function HeroSection() {
@@ -70,7 +70,7 @@ export function HeroSection() {
           </motion.p>
 
           {/* CTAs */}
-          <motion.div
+          {/* <motion.div
             variants={itemVariants}
             className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-20"
           >
@@ -89,7 +89,7 @@ export function HeroSection() {
             >
               Book a Consultation
             </Link>
-          </motion.div>
+          </motion.div> */}
 
           {/* Stats / Trust */}
           <motion.div

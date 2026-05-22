@@ -74,7 +74,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h4 className="font-bold text-white mb-1">Email Us</h4>
-                    <p className="text-gray-400 group-hover:text-blue-400 transition-colors">info@indravex.com</p>
+                    <p className="text-gray-400 group-hover:text-blue-400 transition-colors">indravextechnologies@gmail.com</p>
                   </div>
                 </div>
 
@@ -84,7 +84,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h4 className="font-bold text-white mb-1">Call Us</h4>
-                    <p className="text-gray-400 group-hover:text-purple-400 transition-colors">+91 12345 67890</p>
+                    <p className="text-gray-400 group-hover:text-purple-400 transition-colors">7666506689</p>
                   </div>
                 </div>
 
@@ -95,7 +95,7 @@ export function ContactSection() {
                   <div>
                     <h4 className="font-bold text-white mb-1">Visit Us</h4>
                     <p className="text-gray-400 leading-relaxed group-hover:text-indigo-400 transition-colors">
-                      Pune, Maharashtra, India
+                    Pimple Gurav,Pune, Maharashtra, India
                     </p>
                   </div>
                 </div>

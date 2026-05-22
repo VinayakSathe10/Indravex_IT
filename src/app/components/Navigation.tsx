@@ -41,7 +41,7 @@ export function Navigation() {
           {/* Logo */}
           <Link to="/" className="flex items-center group">
             <img
-              src="/indravex_white_background.png"
+              src="/Indravex Logo .png"
               alt="Indravex Technologies"
               className="h-10 w-auto object-contain invert brightness-110 mix-blend-screen"
             />
@@ -72,14 +72,14 @@ export function Navigation() {
           </div>
 
           {/* CTAs */}
-          <div className="hidden md:flex items-center space-x-4">
+          {/* <div className="hidden md:flex items-center space-x-4">
             <Link
               to="/contact"
               className="px-6 py-2.5 bg-gradient-to-r from-[#0066cc] to-[#8b5cf6] text-white text-sm font-semibold rounded-full hover:shadow-[0_0_20px_rgba(0,102,204,0.4)] transition-all duration-300 transform hover:-translate-y-0.5 active:scale-95"
             >
               Get Started
             </Link>
-          </div>
+          </div> */}
 
           {/* Mobile Menu Button */}
           <div className="md:hidden">

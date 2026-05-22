@@ -22,7 +22,7 @@ export function Footer() {
           <div className="space-y-6">
             <Link to="/" className="flex items-center group">
               <img
-                src="/indravex_white_background.png"
+                src="/Indravex Logo .png"
                 alt="Indravex Technologies"
                 className="h-12 w-auto object-contain invert brightness-110 mix-blend-screen"
               />
@@ -93,19 +93,20 @@ export function Footer() {
                 <div className="w-8 h-8 rounded-lg bg-blue-500/10 flex items-center justify-center text-[#0066cc]">
                   <Mail size={16} />
                 </div>
-                <span className="text-gray-400 text-sm group-hover:text-white transition-colors">info@indravex.com</span>
+                <span className="text-gray-400 text-sm group-hover:text-white transition-colors"> indravextechnologies@gmail.com
+                </span>
               </li>
               <li className="flex items-start gap-3 group">
                 <div className="w-8 h-8 rounded-lg bg-purple-500/10 flex items-center justify-center text-[#8b5cf6]">
                   <Phone size={16} />
                 </div>
-                <span className="text-gray-400 text-sm group-hover:text-white transition-colors">+91 12345 67890</span>
+                <span className="text-gray-400 text-sm group-hover:text-white transition-colors">7666506689</span>
               </li>
               <li className="flex items-start gap-3 group">
                 <div className="w-8 h-8 rounded-lg bg-indigo-500/10 flex items-center justify-center text-indigo-400">
                   <MapPin size={16} />
                 </div>
-                <span className="text-gray-400 text-sm group-hover:text-white transition-colors">
+                <span className="text-gray-400 text-sm group-hover:text-white transition-colors">Pimple Gurav,
                   Pune, Maharashtra,<br />India
                 </span>
               </li>

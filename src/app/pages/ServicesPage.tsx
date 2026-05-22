@@ -16,6 +16,7 @@ export function ServicesPage() {
     {
       id: "ai",
       icon: Cpu,
+      image: "/images/services/AI Automation.jpg.jpeg",
       title: "AI & Intelligent Automation",
       description: "We build cognitive systems that learn, adapt, and automate complex decision-making processes.",
       longDescription: "Our AI solutions go beyond simple automation. We deploy sophisticated machine learning models and neural networks that integrate deeply into your business operations, providing predictive insights and autonomous workflows.",
@@ -31,6 +32,7 @@ export function ServicesPage() {
     {
       id: "product",
       icon: Code2,
+      image: "/images/services/Microservices.jpg.jpeg",
       title: "Product Engineering",
       description: "End-to-end digital product development focused on scalability and high-performance user experiences.",
       longDescription: "From architectural design to deployment, we engineer products that are built to scale. Our team follows agile methodologies to deliver robust, high-quality software that meets modern market demands.",
@@ -46,6 +48,7 @@ export function ServicesPage() {
     {
       id: "cloud",
       icon: Layers,
+      image: "/images/services/Cloude Platform.jpg.jpeg",
       title: "Cloud & Platform Solutions",
       description: "Modernizing IT infrastructure with resilient, distributed cloud-native platforms.",
       longDescription: "We help enterprises migrate, optimize, and manage their cloud infrastructure. Our expertise spans multi-cloud strategies, serverless computing, and high-availability architecture design.",
@@ -61,6 +64,7 @@ export function ServicesPage() {
     {
       id: "data",
       icon: BarChart,
+      image: "/images/services/data intellegen.jpg.jpeg",
       title: "Data Intelligence",
       description: "Turning vast data streams into strategic assets through advanced analytics and visualizations.",
       longDescription: "Empower your decision-making with data-driven clarity. We build comprehensive data pipelines and visualization dashboards that reveal hidden patterns and growth opportunities.",
@@ -155,24 +159,27 @@ export function ServicesPage() {
 
               {/* Visual Side */}
               <div className="flex-1 w-full">
-                <div className={`relative aspect-[4/3] rounded-[3rem] bg-gradient-to-br ${service.gradient} border border-white/10 flex items-center justify-center group overflow-hidden`}>
-                  {/* Decorative Elements */}
-                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(255,255,255,0.05)_0%,transparent_70%)]" />
-                  <div className="absolute inset-0 opacity-20 group-hover:opacity-40 transition-opacity duration-700 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]" />
+                <div className={`relative aspect-[4/3] rounded-[2.5rem] md:rounded-[3rem] border border-white/10 bg-gradient-to-br ${service.gradient} group overflow-hidden shadow-2xl z-10`}>
+                  {/* Service Image */}
+                  <motion.img
+                    src={service.image}
+                    alt={service.title}
+                    whileHover={{ scale: 1.05 }}
+                    transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
+                    className="absolute inset-0 w-full h-full object-cover mix-blend-normal opacity-90 transition-opacity duration-300 group-hover:opacity-100"
+                  />
 
-                  {/* Floating Icon */}
-                  <motion.div
-                    animate={{ y: [0, -20, 0], rotate: [0, 5, 0] }}
-                    transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                    className="relative z-10 w-32 h-32 rounded-[2rem] bg-white/5 backdrop-blur-xl border border-white/20 flex items-center justify-center text-white/50 group-hover:text-white transition-colors duration-500"
-                  >
-                    <service.icon size={64} strokeWidth={1} />
-                  </motion.div>
+                  {/* Blending Overlay - Vignette and Ambient Gradient Gradients */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent opacity-85 group-hover:opacity-75 transition-opacity duration-300" />
+                  <div className={`absolute inset-0 bg-gradient-to-br ${service.gradient} mix-blend-color opacity-30 group-hover:opacity-20 transition-opacity duration-300`} />
 
-                  {/* Corners */}
-                  <div className="absolute top-8 right-8 text-white/20">
+                  {/* Decorative Subtle Corner Details */}
+                  <div className="absolute top-8 right-8 text-white/40 drop-shadow-md group-hover:text-white/80 transition-colors duration-300">
                     <Sparkles size={24} />
                   </div>
+
+                  {/* Light Reflection glow overlay */}
+                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(255,255,255,0.08)_0%,transparent_75%)] pointer-events-none" />
                 </div>
               </div>
             </motion.div>
